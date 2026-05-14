@@ -1,0 +1,26 @@
+{
+  "name": "exemploaula06",
+  "version": "1.0.0",
+  "description": "Projeto de exemplos sobre herança em TypeScript",
+  "main": "index.js",
+   "scripts": {
+    "build": "tsc",
+    "dev:01": "ts-node src/ex01.ts",
+    "dev:02": "ts-node src/ex02.ts",
+    "dev:03": "ts-node src/ex03.ts",
+    "dev:04": "ts-node src/ex04.ts",
+    "dev:05": "ts-node src/ex05.ts",
+    "dev:06": "ts-node src/ex06.ts",
+    "dev:07": "ts-node src/ex07.ts",
+    "dev:08": "ts-node src/ex08.ts",
+    "dev:09": "ts-node src/ex09.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
